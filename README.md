@@ -1,3 +1,125 @@
+<!-- Language switch -->
+<p align="right">
+  <a href="#-offline-chatbot---intelligent-assistant">English</a> | 
+  <a href="#-chatbot-offline---assistant-intelligent">Français</a>
+</p>
+
+# 🤖 Offline Chatbot - Intelligent Assistant
+
+A fully offline chatbot based on a rule engine, running entirely in the browser with no server and no online AI.
+
+## ✨ Features
+
+- **Rule engine**: Works with a set of rules defined in a JSON file
+- **Modern UI**: Interactive chat interface with clean chat bubbles
+- **Animations**: Typing animation to simulate natural bot replies
+- **Dynamic responses**: Randomized responses to avoid repetition
+- **Local history**: Automatic conversation saving in the browser’s local storage
+- **Conversation resume**: Continue the conversation where you left off
+
+## 🚀 Getting Started
+
+1. Clone or download the project
+2. Open `index.html` in your web browser (Chrome, Firefox, Edge, etc.)
+3. Start chatting with the chatbot!
+
+> **Note**: The chatbot runs fully offline. No internet connection is required.
+
+## 📁 Project Structure
+
+```text
+Chatbot/
+├── index.html          # Main interface
+├── styles.css          # CSS styles
+├── chatbot.js          # Chatbot engine
+├── rules.json          # Chatbot rules and intents
+└── README.md           # Documentation
+```
+
+## 🎯 How does it work?
+
+### Rule Engine
+
+The chatbot uses a pattern-matching system to identify the user’s intent. Rules are defined in `rules.json` with:
+
+- **Patterns**: Keywords or phrases that trigger an intent
+- **Responses**: A list of possible responses (randomly selected)
+
+### Rule Example
+
+```json
+{
+  "greetings": {
+    "patterns": [
+      "bonjour",
+      "salut",
+      "hello"
+    ],
+    "responses": [
+      "Bonjour ! Comment puis-je vous aider ?",
+      "Salut ! Que puis-je faire pour vous ?"
+    ]
+  }
+}
+```
+
+### Supported Intents
+
+The chatbot recognizes multiple intents:
+
+- **Greetings**: bonjour, salut, hello, etc.
+- **Goodbyes**: au revoir, bye, à bientôt, etc.
+- **Help**: aide, help, fonctionnalités, etc.
+- **Time**: quelle heure, time, etc.
+- **Weather**: météo, temps, weather, etc.
+- **Thanks**: merci, thanks, etc.
+- **Status**: comment allez-vous, ça va, etc.
+- **Name**: quel est ton nom, qui es-tu, etc.
+
+### Customization
+
+You can easily add new intents by editing `rules.json`:
+
+1. Open `rules.json`
+2. Add a new entry with `patterns` and `responses`
+3. Reload the page to apply changes
+
+## 💾 History
+
+Conversations are automatically saved in the browser’s local storage (`localStorage`). You can:
+
+- **Clear**: Removes only the current display (button “Effacer”)
+- **Reset**: Permanently removes the saved history (button “Réinitialiser”)
+
+## 🎨 UI Highlights
+
+- Modern and responsive design
+- Clean chat bubbles
+- Typing animation for bot replies
+- Auto-scroll to new messages
+- Mobile-friendly interface
+
+## 🔧 Technologies Used
+
+- **HTML5**: UI structure
+- **CSS3**: Modern styling with animations
+- **JavaScript (ES6+)**: Chatbot engine and logic
+- **LocalStorage**: Local history storage
+
+## 📝 License
+
+This project is free to use for personal or educational projects.
+
+## 🤝 Contributing
+
+Feel free to improve the project by:
+
+- Adding new intents in `rules.json`
+- Improving the pattern-matching system
+- Adding new features
+
+---
+
 # 🤖 Chatbot Offline - Assistant Intelligent
 
 Un chatbot entièrement hors-ligne basé sur un moteur de règles, fonctionnant uniquement dans le navigateur sans serveur ni IA en ligne.
@@ -21,7 +143,7 @@ Un chatbot entièrement hors-ligne basé sur un moteur de règles, fonctionnant 
 
 ## 📁 Structure du projet
 
-```
+```text
 Chatbot/
 ├── index.html          # Interface principale
 ├── styles.css          # Styles CSS
@@ -107,11 +229,11 @@ Ce projet est libre d'utilisation pour des projets personnels ou éducatifs.
 ## 🤝 Contribution
 
 N'hésitez pas à améliorer le projet en :
+
 - Ajoutant de nouvelles intentions dans `rules.json`
 - Améliorant le système de correspondance de patterns
 - Ajoutant de nouvelles fonctionnalités
 
 ---
 
-**Amusez-vous bien avec votre chatbot offline ! 🎉**
-
+**Have fun with your offline chatbot!**
