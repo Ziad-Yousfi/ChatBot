@@ -4,9 +4,19 @@
   <a href="#-chatbot-offline---assistant-intelligent">Français</a>
 </p>
 
+<div align="center">
+
+<img src="robot.png" alt="Logo" width="140" />
+
 # 🤖 Offline Chatbot - Intelligent Assistant
 
-A fully offline chatbot based on a rule engine, running entirely in the browser with no server and no online AI.
+**A fully offline chatbot based on a rule engine, running entirely in the browser with no server and no online AI.**
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+
+</div>
 
 ## ✨ Features
 
